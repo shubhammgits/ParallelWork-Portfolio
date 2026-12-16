@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2000" width="1600" height="2000">
+  <title>Crop guide for the two portraits: 4:5, 1600 × 2000 px</title>
+  <!-- Overlay this on a photo in any editor. Keep the face inside the blue safe area. -->
+  <rect x="0" y="0" width="1600" height="2000" fill="none" stroke="#151311" stroke-width="8"/>
+  <!-- safe area: matches the crop marks drawn on the site (7% inset) -->
+  <rect x="112" y="140" width="1376" height="1720" fill="none" stroke="#a4dded" stroke-width="4" stroke-dasharray="24 16"/>
+  <!-- thirds -->
+  <g stroke="#a4dded" stroke-width="2" opacity=".6">
+    <line x1="533" y1="0" x2="533" y2="2000"/><line x1="1067" y1="0" x2="1067" y2="2000"/>
+    <line x1="0" y1="667" x2="1600" y2="667"/><line x1="0" y1="1333" x2="1600" y2="1333"/>
+  </g>
+  <!-- eye line: the site keeps object-position near 35% from the top -->
+  <line x1="112" y1="700" x2="1488" y2="700" stroke="#ede6d9" stroke-width="3"/>
+  <!-- headroom: top of head around here -->
+  <line x1="560" y1="300" x2="1040" y2="300" stroke="#ede6d9" stroke-width="3" stroke-dasharray="10 10"/>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="40" fill="#ede6d9">
+    <text x="130" y="200">safe area</text>
+    <text x="1050" y="290">top of head</text>
+    <text x="130" y="690">eye line</text>
+    <text x="130" y="1960">4:5 · 1600 × 2000 px · export as WebP, quality 80</text>
+  </g>
+</svg>

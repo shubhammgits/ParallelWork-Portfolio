@@ -1,0 +1,866 @@
+{
+  "ranAt": "2026-12-16T19:55:59.394Z",
+  "base": "/ParallelWork-Portfolio/",
+  "passed": 143,
+  "failed": 0,
+  "results": [
+    {
+      "group": "viewport 360",
+      "name": "Page is exactly screen-wide on first load (no zoom-out)",
+      "pass": true,
+      "detail": "layout width 360, content 360, screen 360"
+    },
+    {
+      "group": "viewport 360",
+      "name": "Work, About and Contact visible in the header",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "viewport 360",
+      "name": "Headline and studio credit on the first screen",
+      "pass": true,
+      "detail": "credit bottom 244px of 740"
+    },
+    {
+      "group": "viewport 360",
+      "name": "\"Try the desk\" and \"See our work\" on the first screen",
+      "pass": true,
+      "detail": "buttons end at 312px of 740"
+    },
+    {
+      "group": "viewport 360",
+      "name": "No horizontal page overflow after scrolling everything in",
+      "pass": true,
+      "detail": "scrollWidth 360, layout width 360, screen 360"
+    },
+    {
+      "group": "viewport 360",
+      "name": "No element pushed outside the viewport or clipped",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "viewport 360",
+      "name": "All 14 images loaded after scrolling",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "viewport 360",
+      "name": "No console errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "viewport 360",
+      "name": "No failed or 4xx requests (subfolder base path)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "viewport 360",
+      "name": "No requests to any other host",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "viewport 390",
+      "name": "Page is exactly screen-wide on first load (no zoom-out)",
+      "pass": true,
+      "detail": "layout width 390, content 390, screen 390"
+    },
+    {
+      "group": "viewport 390",
+      "name": "Work, About and Contact visible in the header",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "viewport 390",
+      "name": "Headline and studio credit on the first screen",
+      "pass": true,
+      "detail": "credit bottom 253px of 844"
+    },
+    {
+      "group": "viewport 390",
+      "name": "\"Try the desk\" and \"See our work\" on the first screen",
+      "pass": true,
+      "detail": "buttons end at 321px of 844"
+    },
+    {
+      "group": "viewport 390",
+      "name": "No horizontal page overflow after scrolling everything in",
+      "pass": true,
+      "detail": "scrollWidth 390, layout width 390, screen 390"
+    },
+    {
+      "group": "viewport 390",
+      "name": "No element pushed outside the viewport or clipped",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "viewport 390",
+      "name": "All 14 images loaded after scrolling",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "viewport 390",
+      "name": "No console errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "viewport 390",
+      "name": "No failed or 4xx requests (subfolder base path)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "viewport 390",
+      "name": "No requests to any other host",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "viewport 768",
+      "name": "Page is exactly screen-wide on first load (no zoom-out)",
+      "pass": true,
+      "detail": "layout width 768, content 768, screen 768"
+    },
+    {
+      "group": "viewport 768",
+      "name": "Work, About and Contact visible in the header",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "viewport 768",
+      "name": "Headline and studio credit on the first screen",
+      "pass": true,
+      "detail": "credit bottom 260px of 1024"
+    },
+    {
+      "group": "viewport 768",
+      "name": "\"Try the desk\" and \"See our work\" on the first screen",
+      "pass": true,
+      "detail": "buttons end at 328px of 1024"
+    },
+    {
+      "group": "viewport 768",
+      "name": "No horizontal page overflow after scrolling everything in",
+      "pass": true,
+      "detail": "scrollWidth 768, layout width 768, screen 768"
+    },
+    {
+      "group": "viewport 768",
+      "name": "No element pushed outside the viewport or clipped",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "viewport 768",
+      "name": "All 14 images loaded after scrolling",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "viewport 768",
+      "name": "No console errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "viewport 768",
+      "name": "No failed or 4xx requests (subfolder base path)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "viewport 768",
+      "name": "No requests to any other host",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "viewport 1440",
+      "name": "Page is exactly screen-wide on first load (no zoom-out)",
+      "pass": true,
+      "detail": "layout width 1440, content 1440, screen 1440"
+    },
+    {
+      "group": "viewport 1440",
+      "name": "Work, About and Contact visible in the header",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "viewport 1440",
+      "name": "Headline and studio credit on the first screen",
+      "pass": true,
+      "detail": "credit bottom 292px of 900"
+    },
+    {
+      "group": "viewport 1440",
+      "name": "\"Try the desk\" and \"See our work\" on the first screen",
+      "pass": true,
+      "detail": "buttons end at 848px of 900"
+    },
+    {
+      "group": "viewport 1440",
+      "name": "No horizontal page overflow after scrolling everything in",
+      "pass": true,
+      "detail": "scrollWidth 1440, layout width 1440, screen 1440"
+    },
+    {
+      "group": "viewport 1440",
+      "name": "No element pushed outside the viewport or clipped",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "viewport 1440",
+      "name": "All 14 images loaded after scrolling",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "viewport 1440",
+      "name": "No console errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "viewport 1440",
+      "name": "No failed or 4xx requests (subfolder base path)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "viewport 1440",
+      "name": "No requests to any other host",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "desk 1440",
+      "name": "Starts at 1600 mm in both views",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "desk 1440",
+      "name": "Owner side starts folded shut",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "desk 1440",
+      "name": "+ button: 1650 mm in drawing, readout and message",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "desk 1440",
+      "name": "First change opens the fold",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "desk 1440",
+      "name": "Arrow key on the slider: 1700 mm",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "desk 1440",
+      "name": "End key: 2400 mm (maximum)",
+      "pass": true,
+      "detail": "2400 millimetres"
+    },
+    {
+      "group": "desk 1440",
+      "name": "+ is disabled at the maximum",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "desk 1440",
+      "name": "Units to cm: both views say 240 cm, depth 70 cm",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "desk 1440",
+      "name": "Units to inches: 94.5 in in both views",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "desk 1440",
+      "name": "Dragging the handle narrows the desk, message follows",
+      "pass": true,
+      "detail": "1650 mm"
+    },
+    {
+      "group": "desk 1440",
+      "name": "Try the desk changes the width in both views",
+      "pass": true,
+      "detail": "1650 → 1950 mm"
+    },
+    {
+      "group": "desk 1440",
+      "name": "Fold toggle closes and reports state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "desk 1440",
+      "name": "Simulation made no outside request",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "desk 1440",
+      "name": "Live region announces the width",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "desk 390 touch",
+      "name": "Starts on the customer view",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "desk 390 touch",
+      "name": "One tap shows the owner view",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "desk 390 touch",
+      "name": "Try the desk animates, then shows the owner view with the new width",
+      "pass": true,
+      "detail": "1900 mm"
+    },
+    {
+      "group": "desk 390 touch",
+      "name": "Touch drag on the handle changes the width",
+      "pass": true,
+      "detail": "1200 mm"
+    },
+    {
+      "group": "miniatures",
+      "name": "Miniature code is not loaded with the first screen",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "miniatures",
+      "name": "Floor plan loads on demand",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "miniatures",
+      "name": "Starts 4 × 3 m = 12.00 m²",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "miniatures",
+      "name": "“Make it 5 × 3 m”: area 15.00 m², request says 15.00 m²",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "miniatures",
+      "name": "Request keeps “not a price”",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "miniatures",
+      "name": "Width + : 5 × 3.5 = 17.50 m²",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "miniatures",
+      "name": "Dragging the corner changes the area",
+      "pass": true,
+      "detail": "16.25"
+    },
+    {
+      "group": "miniatures",
+      "name": "Solar list starts at 310 W",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "miniatures",
+      "name": "Ticking the kettle: 2.31 kW and a heavy-load note",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "miniatures",
+      "name": "Light count + : list shows × 7",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "miniatures",
+      "name": "Before/after fold loads on demand",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "miniatures",
+      "name": "“Show the request” moves the fold to 0%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "miniatures",
+      "name": "Arrow key moves the fold",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "miniatures",
+      "name": "Trowel recording not downloaded until asked",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "miniatures",
+      "name": "Play the trowel: muted video with controls loads and plays",
+      "pass": true,
+      "detail": "{\"muted\":true,\"ready\":4,\"src\":\"http://localhost:5199/ParallelWork-Portfolio/assets/work/dynatella-trowel.mp4\",\"playing\":true,\"controls\":true}"
+    },
+    {
+      "group": "miniatures",
+      "name": "Loupe appears over a contact-sheet frame on mouse hover",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "miniatures",
+      "name": "No console errors in miniatures",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "handshake 1440",
+      "name": "3D code is not loaded with the first screen",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "handshake 1440",
+      "name": "Scene loads when the About section is near",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "handshake 1440",
+      "name": "The figures are actually drawn (canvas is not blank)",
+      "pass": true,
+      "detail": "pixel spread 21.8"
+    },
+    {
+      "group": "handshake 1440",
+      "name": "Scroll plays approach → reach → shake → release → walk on",
+      "pass": true,
+      "detail": "approach → approach → reach → shake → release → walk-on"
+    },
+    {
+      "group": "handshake 1440",
+      "name": "Blue measurement between their hands counts down",
+      "pass": true,
+      "detail": "4694 → 1383 → 81 mm"
+    },
+    {
+      "group": "handshake 1440",
+      "name": "“0 mm apart” shows only during the handshake",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "handshake 1440",
+      "name": "Names come from the config",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "handshake 1440",
+      "name": "Scrolling back up reverses it",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "handshake 1440",
+      "name": "No console errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "handshake 390",
+      "name": "3D code is not loaded with the first screen",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "handshake 390",
+      "name": "Scene loads when the About section is near",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "handshake 390",
+      "name": "The figures are actually drawn (canvas is not blank)",
+      "pass": true,
+      "detail": "pixel spread 24.6"
+    },
+    {
+      "group": "handshake 390",
+      "name": "Scroll plays approach → reach → shake → release → walk on",
+      "pass": true,
+      "detail": "approach → approach → reach → shake → release → walk-on"
+    },
+    {
+      "group": "handshake 390",
+      "name": "Blue measurement between their hands counts down",
+      "pass": true,
+      "detail": "2433 → 770 → 81 mm"
+    },
+    {
+      "group": "handshake 390",
+      "name": "“0 mm apart” shows only during the handshake",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "handshake 390",
+      "name": "Names come from the config",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "handshake 390",
+      "name": "Scrolling back up reverses it",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "handshake 390",
+      "name": "No console errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "brief",
+      "name": "Empty submit: business error shown and focused",
+      "pass": true,
+      "detail": "Add your business name, or what you sell and where."
+    },
+    {
+      "group": "brief",
+      "name": "No question chosen: question error shown",
+      "pass": true,
+      "detail": "Choose the question customers ask most, or \"Something else\"."
+    },
+    {
+      "group": "brief",
+      "name": "Brief written with business, question and detail",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "brief",
+      "name": "One WhatsApp button for each of us",
+      "pass": true,
+      "detail": "Send to Shubham on WhatsApp | Send to Anshul on WhatsApp"
+    },
+    {
+      "group": "brief",
+      "name": "WhatsApp links go to our two configured numbers only",
+      "pass": true,
+      "detail": "/918743025203, /919868595497"
+    },
+    {
+      "group": "brief",
+      "name": "Decoded WhatsApp text equals the brief exactly, for both",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "brief",
+      "name": "Email goes to both of us, with subject and body",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "brief",
+      "name": "“Paste into the chat” hint hidden when contacts exist",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "brief",
+      "name": "Copy brief puts the exact text on the clipboard",
+      "pass": true,
+      "detail": "Brief copied."
+    },
+    {
+      "group": "brief",
+      "name": "Editing the brief updates both WhatsApp links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "brief",
+      "name": "Direct contact lists both of us",
+      "pass": true,
+      "detail": "https://wa.me/918743025203, mailto:shubhamm18.work@gmail.com, https://wa.me/919868595497, mailto:anshulrajput338@gmail.com"
+    },
+    {
+      "group": "brief",
+      "name": "Nothing was sent: no request left this machine",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "brief",
+      "name": "Without contacts: no WhatsApp or email, “Copy brief” and the hint shown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "brief",
+      "name": "A number typed by the visitor never becomes a link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "keyboard",
+      "name": "First Tab reaches “Skip to our work”",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "keyboard",
+      "name": "Tab reaches nav, desk buttons, slider, units, fold toggle, Try the desk and See our work",
+      "pass": true,
+      "detail": "Skip to our work → Parallel Work, back to top → Work → About → Contact → Make the desk narrower (50 mm) → desk-width → Make the desk wider (50 mm) → unit → fold-toggle → try-desk → See our work → Play the trowel 6 s, no  → fp-five → Length half a metre shorter → Length half a metre longer"
+    },
+    {
+      "group": "keyboard",
+      "name": "Every focused control shows a visible focus ring",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "keyboard",
+      "name": "Enter on “Try the desk” works",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "keyboard",
+      "name": "Skip link jumps to the work",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "keyboard",
+      "name": "Brief can be completed with the keyboard alone",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "reduced motion",
+      "name": "No scroll animation layer (html.motion absent)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "reduced motion",
+      "name": "No draw-in intro on the desk",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "reduced motion",
+      "name": "Owner message is not shown folded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "reduced motion",
+      "name": "Width changes instantly, without a tween",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "reduced motion",
+      "name": "Contact-sheet frames visible without reveal masks",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "reduced motion",
+      "name": "Handshake scene: one still frame of the handshake, no scroll-pinning",
+      "pass": true,
+      "detail": "{\"still\":true,\"phase\":\"shake\",\"pinned\":false}"
+    },
+    {
+      "group": "no JavaScript",
+      "name": "Headline, drawing and owner message all present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "no JavaScript",
+      "name": "Floor plan first frame and both compare sides present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "feedback",
+      "name": "Public default: no quotes section, “Try the work” shown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "feedback",
+      "name": "No star ratings or quote marks anywhere",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "feedback",
+      "name": "Only the approved entry renders; “Try the work” steps aside",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "links",
+      "name": "All 4 in-page links have targets",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "links",
+      "name": "Live link responds: https://shubhammgits.github.io/Dyntella-/",
+      "pass": true,
+      "detail": "HTTP 200, “Dynatella Enterprises · Seamless Floors, Lusaka (Preview)”"
+    },
+    {
+      "group": "links",
+      "name": "Live link responds: https://romanowebpage.netlify.app/",
+      "pass": true,
+      "detail": "HTTP 200, “Romano Furniture · Harare · Made-to-measure school & office ”"
+    },
+    {
+      "group": "links",
+      "name": "Live link responds: https://shubhammgits.github.io/cellgenius/",
+      "pass": true,
+      "detail": "HTTP 200, “CellGenius Zimbabwe · Solar Planner (Preview)”"
+    },
+    {
+      "group": "links",
+      "name": "Live link responds: https://shubhammgits.github.io/sai-hi-tech-nursery/",
+      "pass": true,
+      "detail": "HTTP 200, “Sai Hi-Tech Nursery Garden: rose plants by shade from Krishn”"
+    },
+    {
+      "group": "links",
+      "name": "Live link responds: https://shubhammgits.github.io/isuru-furniture/",
+      "pass": true,
+      "detail": "HTTP 200, “Isuru Furniture – The Glass-door Display Cabinet (Preview)”"
+    },
+    {
+      "group": "links",
+      "name": "Live link responds: https://shubhammgits.github.io/DMJ-Creative-Kitchens/",
+      "pass": true,
+      "detail": "HTTP 200, “DMJ Creative Kitchens · Plan every flat's kitchen once (Prev”"
+    },
+    {
+      "group": "links",
+      "name": "Live link responds: https://shubhammgits.github.io/grakx-clothing/",
+      "pass": true,
+      "detail": "HTTP 200, “GrakX Cloths · Own Your Vibe, Noida (Preview)”"
+    },
+    {
+      "group": "links",
+      "name": "Every contact link on the page is one of ours (no client or visitor numbers)",
+      "pass": true,
+      "detail": "https://wa.me/918743025203, mailto:shubhamm18.work@gmail.com, https://wa.me/919868595497, mailto:anshulrajput338@gmail.com"
+    },
+    {
+      "group": "links",
+      "name": "“See our work” then Back returns to the top",
+      "pass": true,
+      "detail": "scrollY 872 → 0"
+    },
+    {
+      "group": "links",
+      "name": "Opening a demo then Back returns to the portfolio",
+      "pass": true,
+      "detail": "https://shubhammgits.github.io/Dyntella-/ → http://localhost:5199/ParallelWork-Portfolio/"
+    },
+    {
+      "group": "slow mobile",
+      "name": "First contentful paint under 4 s on a slow connection",
+      "pass": true,
+      "detail": "FCP 1532 ms, headline visible after 3489 ms, load event 3490 ms"
+    },
+    {
+      "group": "slow mobile",
+      "name": "Opening needs under 250 KB (HTML, CSS, JS, fonts; compressed like a real host)",
+      "pass": true,
+      "detail": "223 KB before images; total at load 423 KB incl. 5 below-the-fold images the browser fetched early (199 KB)"
+    },
+    {
+      "group": "slow mobile",
+      "name": "Desk works on the throttled phone",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "dist",
+      "name": "private/ is not in dist",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "dist",
+      "name": "Portrait guides are not in dist",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "dist",
+      "name": "dist feedback file is empty or approved-only",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "dist",
+      "name": "All asset paths are relative (work under any subfolder)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "dist",
+      "name": "No “Oh wow” private demo reply anywhere in the public build",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

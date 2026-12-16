@@ -1,0 +1,675 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Parallel Work / Shubham &amp; Anshul</title>
+<meta name="description" content="Shubham and Anshul, two freelance web developers. We build websites where customers enter the details a business needs, and the owner receives them in one clear message.">
+<meta name="theme-color" content="#151311">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Parallel Work">
+<meta property="og:title" content="Parallel Work / Shubham &amp; Anshul">
+<meta property="og:description" content="Your customer picks a desk. You get the dimensions. Try a working example, then see our work.">
+<meta property="og:image" content="assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A desk drawing on the left, the enquiry with its width on the right, folded down the middle.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/newsreader-display.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="preload" href="assets/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="stylesheet" href="css/site.css">
+<script defer="" src="site.config.js"></script>
+<script defer="" src="content/feedback.js"></script>
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#work">Skip to our work</a>
+
+<svg width="0" height="0" class="defs" aria-hidden="true" focusable="false">
+  <symbol id="mark" viewBox="0 0 40 32">
+    <path fill="currentColor" d="M4 32L14 0H22L12 32Z"></path>
+    <path style="fill: var(--mark-fold, #a4dded)" d="M18 32L28 0H36L26 32Z"></path>
+  </symbol>
+  <symbol id="hand-arrow" viewBox="0 0 60 40">
+    <path d="M3 6c14 2 30 9 40 26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"></path>
+    <path d="M33 30l10 3 2-11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+  </symbol>
+</svg>
+
+<header class="bar">
+  <div class="bar-in">
+    <a class="brand" href="#top" data-bind-label="studio.name" aria-label="Parallel Work, back to top">
+      <svg class="mark" aria-hidden="true" focusable="false"><use href="#mark"></use></svg>
+      <span class="brand-name" data-bind="studio.name">Parallel Work</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO: two people, two sides of the same screen ============ -->
+<section class="hero" id="top" aria-labelledby="hero-title" data-fold="open" data-view="both">
+  <h1 class="hero-title" id="hero-title">
+    <span class="ht ht-a">Your customer picks a desk.</span>
+    <span class="ht ht-b">You get the dimensions.</span>
+  </h1>
+  <p class="byline"><span data-bind="studio.name">Parallel Work</span> / <span data-bind="studio.people">Shubham &amp; Anshul</span></p>
+
+  <div class="viewswitch" role="group" aria-label="Which side to show">
+    <button type="button" data-view-btn="customer" aria-pressed="true" aria-controls="pane-customer">Customer’s screen</button>
+    <button type="button" data-view-btn="owner" aria-pressed="false" aria-controls="pane-owner">Your phone</button>
+  </div>
+
+  <figure class="pane pane-customer" id="pane-customer" aria-labelledby="cust-cap">
+    <figcaption class="pane-cap" id="cust-cap">What your customer sees</figcaption>
+    <div class="desk-stage">
+      <svg class="desk" id="desk" viewBox="0 0 720 372" role="img" aria-labelledby="desk-title">
+        <title id="desk-title">Line drawing of a reception desk, 1600 mm wide, 700 mm deep and 1050 mm high.</title>
+        <g id="desk-art"><!-- desk:static --><line class="floor" x1="20" y1="296" x2="700" y2="296"></line><g class="d-faces"><polygon pathLength="1" class="d-body-top" points="76,72.9 130.9,38.6 482.9,38.6 428,72.9"></polygon><polygon pathLength="1" class="d-top" points="70.3,65 95.4,49.3 458.8,49.3 433.7,65"></polygon><polygon pathLength="1" class="d-side" points="428,72.9 482.9,38.6 482.9,261.7 428,296"></polygon><polygon pathLength="1" class="d-side" points="433.7,65 458.8,49.3 458.8,57.3 433.7,72.9"></polygon><rect pathLength="1" class="d-front" x="76" y="72.9" width="352" height="205.5"></rect><rect pathLength="1" class="d-ledge" x="70.3" y="65" width="363.4" height="7.9"></rect><rect pathLength="1" class="d-plinth" x="81.3" y="278.4" width="341.4" height="17.6"></rect></g><g class="d-lines"><line pathLength="1" x1="164" y1="74.9" x2="164" y2="278.4"></line><line pathLength="1" x1="252" y1="74.9" x2="252" y2="278.4"></line><line pathLength="1" x1="340" y1="74.9" x2="340" y2="278.4"></line><line pathLength="1" x1="76" y1="82.6" x2="428" y2="82.6"></line></g><g class="dim dim-h"><line x1="64.3" y1="65" x2="28" y2="65"></line><line x1="70" y1="296" x2="28" y2="296"></line><line x1="36" y1="65" x2="36" y2="296"></line><line class="tick" x1="31" y1="70" x2="41" y2="60"></line><line class="tick" x1="31" y1="301" x2="41" y2="291"></line><text class="dim-label" x="27" y="180.5" text-anchor="middle" font-size="15" transform="rotate(-90 27 180.5)">1050 mm</text></g><g class="dim dim-d"><line x1="443.7" y1="67" x2="498.6" y2="32.7"></line><line class="tick" x1="438.7" y1="72" x2="448.7" y2="62"></line><line class="tick" x1="493.6" y1="37.7" x2="503.6" y2="27.7"></line><text class="dim-label" x="506.6" y="36.7" font-size="15">700 mm</text></g><g class="dim dim-w"><line x1="76" y1="302" x2="76" y2="334"></line><line x1="428" y1="302" x2="428" y2="334"></line><line x1="76" y1="326" x2="428" y2="326"></line><line class="tick" x1="71" y1="331" x2="81" y2="321"></line><line class="tick" x1="423" y1="331" x2="433" y2="321"></line><text class="dim-label dim-label-w" x="252" y="349" text-anchor="middle" font-size="17">1600 mm</text></g><g class="handle" transform="translate(428 326)"><rect class="handle-hit" x="-22" y="-267" width="44" height="291"></rect><circle class="handle-ring" r="13"></circle><circle class="handle-dot" r="5.5"></circle></g><!-- /desk:static --></g>
+      </svg>
+      <p class="hand hand-desk" aria-hidden="true">drag the edge<svg><use href="#hand-arrow"></use></svg></p>
+    </div>
+    <div class="desk-controls">
+      <div class="desk-width">
+        <button type="button" class="step" data-desk-step="-50" aria-label="Make the desk narrower (50 mm)">−</button>
+        <label class="sr-only" for="desk-width">Desk width</label>
+        <input id="desk-width" type="range" min="1200" max="2400" step="50" value="1600" aria-valuetext="1600 millimetres">
+        <button type="button" class="step" data-desk-step="50" aria-label="Make the desk wider (50 mm)">+</button>
+      </div>
+      <output class="readout" id="desk-readout" for="desk-width" aria-hidden="true">1600 mm</output>
+      <fieldset class="units">
+        <legend class="sr-only">Units</legend>
+        <label><input type="radio" name="unit" value="mm" checked=""><span>mm</span></label>
+        <label><input type="radio" name="unit" value="cm"><span>cm</span></label>
+        <label><input type="radio" name="unit" value="in"><span>in</span></label>
+      </fieldset>
+    </div>
+  </figure>
+
+  <div class="seam" aria-hidden="true"></div>
+
+  <figure class="pane pane-owner" id="pane-owner" aria-labelledby="own-cap">
+    <figcaption class="pane-cap" id="own-cap">What arrives on your phone</figcaption>
+    <button type="button" class="fold-toggle" id="fold-toggle" aria-expanded="true" aria-controls="enquiry"><span>Fold it shut</span></button>
+    <div class="flap">
+      <article class="enquiry" id="enquiry" aria-label="Sample enquiry">
+        <header class="enq-head">
+          <span class="enq-avatar" aria-hidden="true">C</span>
+          <span><strong>New enquiry</strong><br>from the desk page of your website</span>
+        </header>
+        <div class="bubble">
+          <p>Hello, I’d like a quote for a reception desk.</p>
+          <dl class="enq-lines">
+            <div><dt>Design</dt><dd>Counter with ledge</dd></div>
+            <div class="enq-width" data-msg-row="width"><dt>Width</dt><dd data-msg="width">1600 mm</dd></div>
+            <div><dt>Depth</dt><dd data-msg="depth">700 mm</dd></div>
+            <div><dt>Height</dt><dd data-msg="height">1050 mm</dd></div>
+            <div><dt>Finish</dt><dd>Natural oak</dd></div>
+          </dl>
+        </div>
+      </article>
+      <p class="hand hand-owner" aria-hidden="true">same number, your side</p>
+    </div>
+    <p class="owner-note">On a real site the customer’s own WhatsApp opens with this text filled in. Nothing is sent until they press send.</p>
+  </figure>
+
+  <div class="hero-actions">
+    <button type="button" class="btn btn-primary" id="try-desk">Try the desk</button>
+    <a class="btn btn-quiet" href="#work">See our work</a>
+  </div>
+  <p class="sim-note">Simulation with sample sizes. Nothing here contacts anyone.</p>
+  <p class="sr-only" id="desk-status" role="status" aria-live="polite"></p>
+</section>
+
+<!-- ============ WORK ============ -->
+<section class="work" id="work" aria-labelledby="work-title">
+  <div class="sg work-intro" data-rule="">
+    <div class="main">
+      <h2 class="sec-title" id="work-title">Work</h2>
+      <p class="lede">Each project starts from a question customers ask the business. These are concept demos: working previews we built to show each business what its site could do.</p>
+    </div>
+    <aside class="margin">
+      <p class="small">A concept demo is not a launched site, and a business name here shows who the demo was made for. It is not an endorsement.</p>
+    </aside>
+  </div>
+
+  <!-- Case 1: Dynatella -->
+  <article class="case" id="case-dynatella" data-project="dynatella" aria-labelledby="c1-title">
+    <header class="sg case-head" data-rule="">
+      <div class="main">
+        <h3 class="case-q" id="c1-title">How big is the floor? Draw it.</h3>
+      </div>
+      <aside class="margin">
+        <p class="who"><strong>Dynatella Enterprises</strong>, Lusaka. Microcement and commercial floors.</p>
+        <p class="status"><span data-project-status="dynatella">Concept demo</span></p>
+      </aside>
+    </header>
+
+    <figure class="spread" aria-labelledby="c1-spread-cap">
+      <div class="strip">
+        <div class="frame frame-lead" data-loupe="" data-reveal="" style="--ar:1.6">
+          <span class="fno" aria-hidden="true">1</span>
+          <div class="frame-media">
+            <img src="assets/work/dynatella-trowel.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Dynatella demo on a desktop: the visitor has trowelled blue microcement across part of the bare concrete hero.">
+          </div>
+          <button type="button" class="play" data-video="assets/work/dynatella-trowel.mp4" data-poster="assets/work/dynatella-trowel-poster.webp" data-label="Recording of the trowel effect on the Dynatella demo, 6 seconds, no sound">Play the trowel <span>6 s, no sound</span></button>
+          <svg class="pencil-ring" viewBox="0 0 200 120" preserveAspectRatio="none" aria-hidden="true"><path d="M30 14C88-2 178 4 192 44c12 36-40 66-104 70C30 118 2 98 6 62 9 36 40 18 92 12"></path></svg>
+        </div>
+        <div class="frame" data-loupe="" data-reveal="" style="--ar:0.5">
+          <span class="fno" aria-hidden="true">2</span>
+          <div class="frame-media"><img src="assets/work/dynatella-hero-m.webp" width="640" height="1280" loading="lazy" decoding="async" alt="The same hero on a phone, where a finger does the trowelling."></div>
+        </div>
+        <div class="frame" data-loupe="" data-reveal="" style="--ar:1.142">
+          <span class="fno" aria-hidden="true">3</span>
+          <div class="frame-media"><img src="assets/work/dynatella-plan.webp" width="1100" height="963" loading="lazy" decoding="async" alt="Floor plan drawn from two rooms, 5 by 4 metres and 6 by 1.2 metres, with a draggable corner."></div>
+        </div>
+        <div class="frame" data-loupe="" data-reveal="" style="--ar:0.5">
+          <span class="fno" aria-hidden="true">4</span>
+          <div class="frame-media"><img src="assets/work/dynatella-plan-m.webp" width="640" height="1280" loading="lazy" decoding="async" alt="On a phone: total floor area 27.20 square metres, then the room list."></div>
+        </div>
+        <div class="frame" data-loupe="" data-reveal="" style="--ar:1.064">
+          <span class="fno" aria-hidden="true">5</span>
+          <div class="frame-media"><img src="assets/work/dynatella-quote.webp" width="1000" height="940" loading="lazy" decoding="async" alt="The quotation request sheet: rooms, sizes, total area 27.20 square metres, floor type and colour."></div>
+        </div>
+      </div>
+      <figcaption class="spread-cap" id="c1-spread-cap">
+        <span>Dynatella demo, captured on desktop and phone: the trowel hero, the plan that draws itself, the request it writes.</span>
+      </figcaption>
+      <p class="hand hand-ring" aria-hidden="true">the trowel: drag across the bare slab</p>
+    </figure>
+
+    <div class="sg case-body" data-rule="">
+      <div class="main">
+        <div class="tool tool-floor" id="floor-tool">
+          <div class="tool-screen">
+            <svg class="fp" id="fp-svg" viewBox="0 0 600 430" role="img" aria-labelledby="fp-title">
+              <title id="fp-title">Floor plan of a living room, 4 by 3 metres, 12.00 square metres.</title>
+              <g id="fp-art"><!-- fp:static --><g class="fp-grid"><line x1="12" y1="0" x2="12" y2="430"></line><line x1="43" y1="0" x2="43" y2="430"></line><line x1="74" y1="0" x2="74" y2="430"></line><line x1="105" y1="0" x2="105" y2="430"></line><line x1="136" y1="0" x2="136" y2="430"></line><line x1="167" y1="0" x2="167" y2="430"></line><line x1="198" y1="0" x2="198" y2="430"></line><line x1="229" y1="0" x2="229" y2="430"></line><line x1="260" y1="0" x2="260" y2="430"></line><line x1="291" y1="0" x2="291" y2="430"></line><line x1="322" y1="0" x2="322" y2="430"></line><line x1="353" y1="0" x2="353" y2="430"></line><line x1="384" y1="0" x2="384" y2="430"></line><line x1="415" y1="0" x2="415" y2="430"></line><line x1="446" y1="0" x2="446" y2="430"></line><line x1="477" y1="0" x2="477" y2="430"></line><line x1="508" y1="0" x2="508" y2="430"></line><line x1="539" y1="0" x2="539" y2="430"></line><line x1="570" y1="0" x2="570" y2="430"></line><line x1="0" y1="58" x2="600" y2="58"></line><line x1="0" y1="89" x2="600" y2="89"></line><line x1="0" y1="120" x2="600" y2="120"></line><line x1="0" y1="151" x2="600" y2="151"></line><line x1="0" y1="182" x2="600" y2="182"></line><line x1="0" y1="213" x2="600" y2="213"></line><line x1="0" y1="244" x2="600" y2="244"></line><line x1="0" y1="275" x2="600" y2="275"></line><line x1="0" y1="306" x2="600" y2="306"></line><line x1="0" y1="337" x2="600" y2="337"></line><line x1="0" y1="368" x2="600" y2="368"></line><line x1="0" y1="399" x2="600" y2="399"></line></g><rect class="fp-room" x="74" y="58" width="248" height="186"></rect><g class="fp-dim"><line x1="74" y1="34" x2="322" y2="34"></line><line x1="70" y1="38" x2="78" y2="30"></line><line x1="318" y1="38" x2="326" y2="30"></line><text x="198" y="25" text-anchor="middle">4.00 m</text><line x1="50" y1="58" x2="50" y2="244"></line><line x1="46" y1="62" x2="54" y2="54"></line><line x1="46" y1="248" x2="54" y2="240"></line><text x="41" y="151" text-anchor="middle" transform="rotate(-90 41 151)">3.00 m</text></g><text class="fp-name" x="198" y="145" text-anchor="middle">Living room</text><text class="fp-m2" x="198" y="173" text-anchor="middle">12.00 m²</text><g class="fp-handle" transform="translate(322 244)"><circle class="fp-hit" r="26"></circle><circle class="fp-dot" r="9"></circle></g><!-- /fp:static --></g>
+            </svg>
+          </div>
+          <div class="fp-panel">
+            <p class="fp-area"><span class="fp-area-label">Floor area</span> <output id="fp-area">12.00</output> m²</p>
+            <button type="button" class="btn btn-primary" id="fp-five">Make it 5 × 3 m</button>
+            <div class="fp-steppers">
+              <div class="stepper" role="group" aria-labelledby="fp-l-label">
+                <span class="stepper-label" id="fp-l-label">Length</span>
+                <button type="button" data-fp="l" data-d="-0.5" aria-label="Length half a metre shorter">−</button>
+                <output id="fp-l">4.0 m</output>
+                <button type="button" data-fp="l" data-d="0.5" aria-label="Length half a metre longer">+</button>
+              </div>
+              <div class="stepper" role="group" aria-labelledby="fp-w-label">
+                <span class="stepper-label" id="fp-w-label">Width</span>
+                <button type="button" data-fp="w" data-d="-0.5" aria-label="Width half a metre shorter">−</button>
+                <output id="fp-w">3.0 m</output>
+                <button type="button" data-fp="w" data-d="0.5" aria-label="Width half a metre longer">+</button>
+              </div>
+            </div>
+            <div class="req">
+              <p class="req-title">Quotation request</p>
+              <dl>
+                <div><dt>Living room</dt><dd><span data-req="size">4.00 × 3.00 m</span> = <span data-req="area">12.00 m²</span></dd></div>
+                <div><dt>Total floor area</dt><dd data-req="total">12.00 m²</dd></div>
+                <div class="req-price"><dt>Price</dt><dd>Not in the request. Dynatella quotes after checking the floor.</dd></div>
+              </dl>
+            </div>
+            <p class="sr-only" id="fp-status" role="status" aria-live="polite"></p>
+          </div>
+          <p class="tool-cap">Miniature written for this page, with a sample room. Drag the orange corner, use − and +, or tap the button.</p>
+        </div>
+      </div>
+      <aside class="margin" data-reveal="">
+        <h4 class="m-title">The decision</h4>
+        <p>Customers measure first. Each room’s length and width draws a plan to scale, so a wrong number looks wrong before it is sent.</p>
+        <p>The request arrives with every room, the total area, the finish and the current floor. It never carries a price: the demo leaves pricing off unless Dynatella switches on its own rate.</p>
+        <p class="m-link"><a class="link" data-project-link="dynatella" href="https://shubhammgits.github.io/Dyntella-/">Open the Dynatella demo</a></p>
+      </aside>
+    </div>
+  </article>
+
+  <section class="interlude" aria-label="How every demo treats prices">
+    <div class="sg" data-rule="">
+      <div class="main">
+        <p class="interlude-text" data-reveal="">The customer sends the sizes. The business still sets the price.</p>
+      </div>
+      <aside class="margin"><p class="small">Every demo on this page keeps that line. The site collects the details; the owner quotes.</p></aside>
+    </div>
+  </section>
+
+  <!-- Case 2: Romano -->
+  <article class="case" id="case-romano" data-project="romano" aria-labelledby="c2-title">
+    <header class="sg case-head" data-rule="">
+      <div class="main">
+        <h3 class="case-q" id="c2-title">What exactly reaches the workshop?</h3>
+      </div>
+      <aside class="margin">
+        <p class="who"><strong>Romano Furniture</strong>, Harare. Reception desks, office and school furniture, made to measure.</p>
+        <p class="status"><span data-project-status="romano">Concept demo</span></p>
+      </aside>
+    </header>
+
+    <div class="sg case-body" data-rule="">
+      <div class="main">
+        <figure class="closeup" data-reveal="">
+          <div class="closeup-wide frame" data-loupe="">
+            <div class="frame-media"><img src="assets/work/romano-designer.webp" width="1600" height="933" loading="lazy" decoding="async" alt="Romano desk designer on desktop: three desk shapes, sliders for width, depth and height in millimetres, finishes, and a 3D desk."></div>
+          </div>
+          <div class="closeup-phone frame" data-loupe="">
+            <div class="frame-media"><img src="assets/work/romano-designer-m.webp" width="640" height="1280" loading="lazy" decoding="async" alt="The same designer on a phone: width 2400 mm, depth 700 mm, height 1050 mm."></div>
+          </div>
+          <figcaption class="spread-cap">Romano demo, desk designer on desktop and phone. The desk at the top of this page is a simpler version of this idea, written fresh for this site.</figcaption>
+        </figure>
+      </div>
+      <aside class="margin">
+        <h4 class="m-title">The decision</h4>
+        <p>The designer writes millimetres, not adjectives. The workshop gets sizes it can cut to, and the customer never has to describe a shape in words.</p>
+        <p>Nothing is sent from the page. The message opens in the customer’s WhatsApp and waits for them to press send.</p>
+        <p class="m-link"><a class="link" data-project-link="romano" href="https://romanowebpage.netlify.app/">Open the Romano demo</a></p>
+      </aside>
+    </div>
+
+    <div class="anatomy" aria-labelledby="anat-title">
+      <div class="sg" data-rule="">
+        <div class="main"><h4 class="anat-title" id="anat-title">The message the workshop receives, line by line</h4></div>
+        <aside class="margin"><p class="small">Sample values. The format is the demo’s own.</p></aside>
+      </div>
+      <ol class="anat">
+        <li class="sg">
+          <div class="main"><p class="msgline">Hello Romano Furniture, I’d like a quote for a reception desk.</p></div>
+          <div class="margin"><p>Who it is for and what is being asked, before any detail.</p></div>
+        </li>
+        <li class="sg">
+          <div class="main"><p class="msgline"><b>Design:</b> Counter with ledge</p></div>
+          <div class="margin"><p>One of three shapes the customer tapped: straight counter, counter with ledge, or L-shaped desk.</p></div>
+        </li>
+        <li class="sg">
+          <div class="main"><p class="msgline msgline-size"><b>Size:</b> 2400 mm wide × 700 mm deep × 1050 mm high</p><p class="hand hand-size" aria-hidden="true">numbers it can cut to</p></div>
+          <div class="margin"><p>Set with sliders in 50 mm steps: width 1200 to 4000, depth 450 to 1200, height 750 to 1250. An L-shaped desk adds its return length.</p></div>
+        </li>
+        <li class="sg">
+          <div class="main"><p class="msgline"><b>Finish:</b> Natural oak</p></div>
+          <div class="margin"><p>One of four finish swatches.</p></div>
+        </li>
+        <li class="sg">
+          <div class="main"><p class="msgline"><b>For:</b> the school or organisation, if given</p></div>
+          <div class="margin"><p>Optional, so the workshop knows who is asking.</p></div>
+        </li>
+        <li class="sg">
+          <div class="main"><p class="msgline">Sent from the Romano website.</p></div>
+          <div class="margin"><p>Tells the workshop where the enquiry came from.</p></div>
+        </li>
+      </ol>
+    </div>
+  </article>
+
+  <!-- Case 3: CellGenius -->
+  <article class="case" id="case-cellgenius" data-project="cellgenius" aria-labelledby="c3-title">
+    <header class="sg case-head" data-rule="">
+      <div class="main">
+        <h3 class="case-q" id="c3-title">What size inverter do I need?</h3>
+      </div>
+      <aside class="margin">
+        <p class="who"><strong>CellGenius Zimbabwe</strong>, Harare. Solar installations for homes.</p>
+        <p class="status"><span data-project-status="cellgenius">Concept demo</span></p>
+      </aside>
+    </header>
+
+    <figure class="spread spread-3" aria-labelledby="c3-spread-cap">
+      <div class="strip">
+        <div class="frame" data-loupe="" data-reveal="" style="--ar:1.674">
+          <span class="fno" aria-hidden="true">1</span>
+          <div class="frame-media"><img src="assets/work/cellgenius-hero.webp" width="1600" height="956" loading="lazy" decoding="async" alt="CellGenius demo opening at night: “The power’s gone. Again.” above a dark house with solar panels."></div>
+        </div>
+        <div class="frame" data-loupe="" data-reveal="" style="--ar:1.674">
+          <span class="fno" aria-hidden="true">2</span>
+          <div class="frame-media"><img src="assets/work/cellgenius-planner.webp" width="1600" height="956" loading="lazy" decoding="async" alt="The solar planner: appliances ticked in the living room, with the system panel adding up the load."></div>
+        </div>
+        <div class="frame" data-loupe="" data-reveal="" style="--ar:0.462">
+          <span class="fno" aria-hidden="true">3</span>
+          <div class="frame-media"><img src="assets/work/cellgenius-planner-m.webp" width="640" height="1385" loading="lazy" decoding="async" alt="The planner on a phone: a fridge ticked, appliance cards in a grid, a summary bar at the bottom."></div>
+        </div>
+      </div>
+      <figcaption class="spread-cap" id="c3-spread-cap"><span>CellGenius demo, captured on desktop and phone: the outage story, then the planner.</span></figcaption>
+    </figure>
+
+    <div class="sg case-body" data-rule="">
+      <div class="main">
+        <div class="tool tool-solar" id="solar-tool">
+          <ul class="sol-apps">
+            <li data-app="" data-name="Fridge" data-w="150"><label><input type="checkbox" checked=""> Fridge <span class="w">150 W</span></label><span class="qty"><button type="button" data-step="-1" aria-label="One fewer fridge">−</button><span data-qty="">1</span><button type="button" data-step="1" aria-label="One more fridge">+</button></span></li>
+            <li data-app="" data-name="TV" data-w="100"><label><input type="checkbox" checked=""> TV <span class="w">100 W</span></label><span class="qty"><button type="button" data-step="-1" aria-label="One fewer TV">−</button><span data-qty="">1</span><button type="button" data-step="1" aria-label="One more TV">+</button></span></li>
+            <li data-app="" data-name="LED lights" data-w="10"><label><input type="checkbox" checked=""> LED lights <span class="w">10 W each</span></label><span class="qty"><button type="button" data-step="-1" aria-label="One fewer light">−</button><span data-qty="">6</span><button type="button" data-step="1" aria-label="One more light">+</button></span></li>
+            <li data-app="" data-name="Wi-Fi router" data-w="15"><label><input type="checkbox"> Wi-Fi router <span class="w">15 W</span></label><span class="qty"><button type="button" data-step="-1" aria-label="One fewer router">−</button><span data-qty="">1</span><button type="button" data-step="1" aria-label="One more router">+</button></span></li>
+            <li data-app="" data-name="Kettle" data-w="2000" data-heavy="1"><label><input type="checkbox"> Kettle <span class="w">2 kW, heavy load</span></label><span class="qty"><button type="button" data-step="-1" aria-label="One fewer kettle">−</button><span data-qty="">1</span><button type="button" data-step="1" aria-label="One more kettle">+</button></span></li>
+            <li data-app="" data-name="Borehole pump" data-w="750" data-heavy="1"><label><input type="checkbox"> Borehole pump <span class="w">750 W, motor</span></label><span class="qty"><button type="button" data-step="-1" aria-label="One fewer pump">−</button><span data-qty="">1</span><button type="button" data-step="1" aria-label="One more pump">+</button></span></li>
+          </ul>
+          <div class="sol-out">
+            <p class="sol-total"><span>Running together</span> <output id="sol-total">310 W</output></p>
+            <p class="sol-recv">The list CellGenius receives</p>
+            <ul id="sol-list"><li>Fridge × 1 (150 W)</li><li>TV × 1 (100 W)</li><li>LED lights × 6 (10 W each)</li></ul>
+            <p id="sol-empty" hidden="">Tick what you need running.</p>
+            <p id="sol-heavy" class="sol-heavy" hidden="">Includes a heavy load. The installer will want to talk about it.</p>
+            <p class="sr-only" id="sol-status" role="status" aria-live="polite"></p>
+          </div>
+          <p class="tool-cap">Miniature written for this page. Typical wattages as the demo lists them. It adds up the list; it does not size a system.</p>
+        </div>
+      </div>
+      <aside class="margin" data-reveal="">
+        <h4 class="m-title">The decision</h4>
+        <p>Customers tick appliances instead of guessing kVA. The planner adds up typical wattages and calls the result a planning estimate.</p>
+        <p>CellGenius confirms the size after looking at the roof, wiring and board. The demo says so next to the numbers, and so do we.</p>
+        <p class="m-link"><a class="link" data-project-link="cellgenius" href="https://shubhammgits.github.io/cellgenius/">Open the CellGenius demo</a></p>
+      </aside>
+    </div>
+  </article>
+
+  <!-- Secondary index -->
+  <section class="index" aria-labelledby="index-title">
+    <div class="sg" data-rule="">
+      <div class="main">
+        <h3 class="sec-title sec-title-s" id="index-title">More concept demos</h3>
+      </div>
+      <aside class="margin"><p class="small">Same idea, smaller jobs. Each one answers one question.</p></aside>
+    </div>
+    <ul class="idx">
+      <li class="idx-row" data-project="nursery">
+        <div class="idx-thumb frame" data-loupe=""><div class="frame-media"><img src="assets/work/nursery-shades.webp" width="900" height="873" loading="lazy" decoding="async" alt="Ten rose shades as round swatches, with a plant count and an Add to my list button."></div></div>
+        <div class="idx-text">
+          <h4>Sai Hi-Tech Nursery Garden <span>Krishnagiri, Tamil Nadu</span></h4>
+          <p class="idx-q">“Do you have it in this shade?”</p>
+          <p>Rose shades as swatches. Tap one, type how many plants, from one to a thousand, and the list goes out as one WhatsApp message. The page also reads in Tamil.</p>
+          <p class="idx-meta"><span data-project-status="nursery">Concept demo</span><a class="link" data-project-link="nursery" href="https://shubhammgits.github.io/sai-hi-tech-nursery/">Open the demo</a></p>
+        </div>
+      </li>
+      <li class="idx-row" data-project="isuru">
+        <div class="idx-thumb frame" data-loupe=""><div class="frame-media"><img src="assets/work/isuru-width.webp" width="900" height="543" loading="lazy" decoding="async" alt="Illustrated glass-door cabinet with its width marked, beside a width slider."></div></div>
+        <div class="idx-text">
+          <h4>Isuru Furniture <span>Moratuwa, Sri Lanka</span></h4>
+          <p class="idx-q">“Will the cabinet fit my wall?”</p>
+          <p>A slider stretches the cabinet drawing to the width you need, marked as sample dimensions. Isuru confirms the real size.</p>
+          <p class="idx-meta"><span data-project-status="isuru">Concept demo</span><a class="link" data-project-link="isuru" href="https://shubhammgits.github.io/isuru-furniture/">Open the demo</a></p>
+        </div>
+      </li>
+      <li class="idx-row" data-project="dmj">
+        <div class="idx-thumb frame" data-loupe=""><div class="frame-media"><img src="assets/work/dmj-planner.webp" width="900" height="564" loading="lazy" decoding="async" alt="Kitchen planner: layout choices and wall lengths beside an L-shaped kitchen drawn to scale."></div></div>
+        <div class="idx-text">
+          <h4>DMJ Creative Kitchens <span>Zambia</span></h4>
+          <p class="idx-q">“Twelve flats. Do you have to measure every kitchen?”</p>
+          <p>Enter a kitchen once, see it drawn to scale, and send one quotation request for every flat in the block.</p>
+          <p class="idx-meta"><span data-project-status="dmj">Concept demo</span><a class="link" data-project-link="dmj" href="https://shubhammgits.github.io/DMJ-Creative-Kitchens/">Open the demo</a></p>
+        </div>
+      </li>
+      <li class="idx-row" data-project="grakx">
+        <div class="idx-thumb frame" data-loupe=""><div class="frame-media"><img src="assets/work/grakx-tool.webp" width="900" height="564" loading="lazy" decoding="async" alt="Tee designer: garment, colour and print text on the left, a black T-shirt preview on the right."></div></div>
+        <div class="idx-text">
+          <h4>GrakX Cloths <span>Noida</span></h4>
+          <p class="idx-q">“How many of each size?”</p>
+          <p>Class reps set the print, then enter sizes per group or paste a messy WhatsApp list, and the page counts it size by size.</p>
+          <p class="idx-meta"><span data-project-status="grakx">Concept demo</span><a class="link" data-project-link="grakx" href="https://shubhammgits.github.io/grakx-clothing/">Open the demo</a></p>
+        </div>
+      </li>
+    </ul>
+  </section>
+</section>
+
+<!-- ============ PROOF: approved feedback, or "Try the work" ============ -->
+<section class="feedback" id="feedback" aria-labelledby="fb-title" hidden="">
+  <div class="sg" data-rule="">
+    <div class="main">
+      <h2 class="sec-title" id="fb-title">What clients said</h2>
+      <div class="quotes" data-bind="feedback.list"></div>
+    </div>
+    <aside class="margin"><p class="small">Published with each person’s permission, in their own words.</p></aside>
+  </div>
+</section>
+
+<section class="try" id="try-work" data-project="dynatella" aria-labelledby="try-title">
+  <div class="sg" data-rule="">
+    <div class="main">
+      <h2 class="sec-title" id="try-title">Try the work</h2>
+      <p class="lede">The same floor enquiry, reaching Dynatella two ways. Move the fold to compare.</p>
+    </div>
+    <aside class="margin"><p class="small">Both sides come from the Dynatella demo: the chat is its picture of the usual way, the request is the format its calculator writes. Sample data, no real customer.</p></aside>
+  </div>
+  <div class="cmp-wrap">
+    <div class="compare" id="compare" style="--split:50%">
+      <div class="cmp-side cmp-before">
+        <p class="cmp-label">Without the calculator</p>
+        <ol class="chat">
+          <li class="in">Hi, how much for a microcement floor?</li>
+          <li class="out">Hello! What size is the area?</li>
+          <li class="in">Not sure. Living room and the passage</li>
+          <li class="out">Can you measure the length and width?</li>
+          <li class="in">Ok I will check</li>
+          <li class="gap">2 days later</li>
+          <li class="in">Living room is like 5 by 4? Passage I don’t know</li>
+          <li class="stuck">Still no quote</li>
+        </ol>
+      </div>
+      <div class="cmp-side cmp-after">
+        <p class="cmp-label">With the calculator</p>
+        <div class="req req-big">
+          <p class="req-title">Quotation request</p>
+          <dl>
+            <div><dt>Living room</dt><dd>5.00 × 4.00 m = 20.00 m²</dd></div>
+            <div><dt>Passage</dt><dd>6.00 × 1.20 m = 7.20 m²</dd></div>
+            <div><dt>Finish</dt><dd>Microcement, deep blue</dd></div>
+            <div><dt>Current floor</dt><dd>Existing tiles</dd></div>
+            <div class="req-total"><dt>Total area</dt><dd>27.20 m²</dd></div>
+          </dl>
+          <p class="req-foot">Arrived complete, in the first message.</p>
+        </div>
+      </div>
+      <div class="cmp-fold" aria-hidden="true"></div>
+      <div class="cmp-knob" aria-hidden="true"></div>
+      <input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Fold between the usual chat and the request">
+    </div>
+    <div class="cmp-buttons">
+      <button type="button" class="btn btn-quiet" data-split="100" aria-pressed="false">Show the usual chat</button>
+      <button type="button" class="btn btn-quiet" data-split="0" aria-pressed="false">Show the request</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about" aria-labelledby="about-title">
+  <div class="sg" data-rule="">
+    <div class="main">
+      <h2 class="sec-title" id="about-title">We’re Shubham and Anshul.</h2>
+    </div>
+    <aside class="margin"><p class="small">Two freelance web developers, working together as <span data-bind="studio.name">Parallel Work</span>.</p></aside>
+  </div>
+  <!-- Scroll scene: the two of us meet halfway, shake hands on the fold, then walk on. Loaded on demand. -->
+  <div class="meet" id="meet" hidden="">
+    <div class="meet-track">
+      <div class="meet-stage" role="img" aria-label="Animation: Shubham walks in from the left and Anshul from the right, they shake hands in the middle, then walk on together.">
+        <canvas class="meet-canvas" aria-hidden="true"></canvas>
+        <span class="meet-seam" aria-hidden="true"></span>
+        <span class="meet-name" data-who="s" data-person="shubham" aria-hidden="true"><span data-bind="person.name">Shubham</span></span>
+        <span class="meet-name" data-who="a" data-person="anshul" aria-hidden="true"><span data-bind="person.name">Anshul</span></span>
+        <span class="meet-dim" aria-hidden="true"></span>
+        <p class="hand meet-note" aria-hidden="true">0 mm apart</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="diptych">
+    <figure class="person person-s" data-person="shubham">
+      <div class="portrait" data-reveal="">
+        <span class="letter" aria-hidden="true">S</span>
+        <span class="crop" aria-hidden="true"></span>
+      </div>
+      <figcaption>
+        <span class="p-name" data-bind="person.name">Shubham</span>
+        <span class="p-role" data-bind="person.role">Web developer</span>
+        <span class="p-bio" data-bind="person.bio" hidden=""></span>
+        <ul class="p-links" data-bind="person.links" hidden=""></ul>
+      </figcaption>
+    </figure>
+    <figure class="person person-a" data-person="anshul">
+      <div class="portrait" data-reveal="">
+        <span class="letter" aria-hidden="true">A</span>
+        <span class="crop" aria-hidden="true"></span>
+      </div>
+      <figcaption>
+        <span class="p-name" data-bind="person.name">Anshul</span>
+        <span class="p-role" data-bind="person.role">Web developer</span>
+        <span class="p-bio" data-bind="person.bio" hidden=""></span>
+        <ul class="p-links" data-bind="person.links" hidden=""></ul>
+      </figcaption>
+    </figure>
+  </div>
+  <div class="sg" data-rule="">
+    <div class="main">
+      <p class="about-lede">Show us a question customers keep asking. We’ll show you how your site could answer it.</p>
+    </div>
+    <aside class="margin"></aside>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="services" id="services" aria-labelledby="svc-title">
+  <div class="sg" data-rule="">
+    <div class="main">
+      <h2 class="sec-title" id="svc-title">What we build</h2>
+      <p class="lede">Some of this you have just used in our demos. The rest we offer but have not shown here yet, and we say which is which.</p>
+    </div>
+    <aside class="margin">
+      <p class="small"><span class="tag tag-shown">Shown</span> working in a demo on this page</p>
+      <p class="small"><span class="tag tag-proposed">Proposed</span> we can build it; no demo here yet</p>
+    </aside>
+  </div>
+  <ul class="svc">
+    <li class="sg">
+      <div class="main"><h3>Quote and measuring tools</h3><p>Customers enter sizes, rooms or quantities and see them drawn or counted before they send.</p></div>
+      <div class="margin"><span class="tag tag-shown">Shown</span><p class="small">Dynatella, Romano, CellGenius, DMJ, Isuru</p></div>
+    </li>
+    <li class="sg">
+      <div class="main"><h3>Catalogue sites</h3><p>Your products with sizes, finishes and an enquiry button on each, so the question arrives with the product name.</p></div>
+      <div class="margin"><span class="tag tag-shown">Shown</span><p class="small">Romano’s range, Sai Hi-Tech’s rose list</p></div>
+    </li>
+    <li class="sg">
+      <div class="main"><h3>Online stores</h3><p>A cart and checkout for products with fixed prices.</p></div>
+      <div class="margin"><span class="tag tag-proposed">Proposed</span></div>
+    </li>
+    <li class="sg">
+      <div class="main"><h3>Content and stock management</h3><p>A simple place where you change products, prices and stock yourself.</p></div>
+      <div class="margin"><span class="tag tag-proposed">Proposed</span></div>
+    </li>
+    <li class="sg">
+      <div class="main"><h3>Booking tools</h3><p>Customers pick a date or a slot; you confirm it.</p></div>
+      <div class="margin"><span class="tag tag-proposed">Proposed</span></div>
+    </li>
+    <li class="sg">
+      <div class="main"><h3>Payments</h3><p>Online payment through a provider you choose, set up on your own account.</p></div>
+      <div class="margin"><span class="tag tag-proposed">Proposed</span></div>
+    </li>
+    <li class="sg">
+      <div class="main"><h3>WhatsApp automation</h3><p>Every demo above writes the WhatsApp message for the customer. Automatic replies and order updates are the next step.</p></div>
+      <div class="margin"><span class="tag tag-shown">Shown</span><p class="small">Pre-written messages</p><span class="tag tag-proposed">Proposed</span><p class="small">Automatic replies and updates</p></div>
+    </li>
+  </ul>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="process" id="process" aria-labelledby="proc-title">
+  <div class="sg" data-rule="">
+    <div class="main"><h2 class="sec-title" id="proc-title">How we work</h2></div>
+    <aside class="margin"></aside>
+  </div>
+  <ol class="steps">
+    <li class="sg">
+      <div class="main"><h3><span class="n">1</span>Understand the task</h3><p>You show us the question customers keep asking and how orders reach you now. Your current chats, price lists and photos help most.</p></div>
+      <div class="margin"></div>
+    </li>
+    <li class="sg">
+      <div class="main"><h3><span class="n">2</span>Agree scope and price in writing</h3><p>We write down what the site will do, what it will not, the price and the timeline. Work starts when you confirm.</p></div>
+      <div class="margin"></div>
+    </li>
+    <li class="sg">
+      <div class="main"><h3><span class="n">3</span>Share a working preview</h3><p>You get a link to a working preview, like the demos above, to try on your own phone.</p></div>
+      <div class="margin"></div>
+    </li>
+    <li class="sg">
+      <div class="main"><h3><span class="n">4</span>Review and hand over</h3><p>We make the changes you ask for within the agreed scope, then hand over the site, its files and a short guide to updating it.</p></div>
+      <div class="margin"></div>
+    </li>
+  </ol>
+</section>
+
+<!-- ============ CONTACT: brief generator ============ -->
+<section class="contact" id="contact" aria-labelledby="contact-title">
+  <div class="sg" data-rule="">
+    <div class="main">
+      <h2 class="sec-title" id="contact-title">What do customers keep asking you?</h2>
+      <p class="lede">Answer two questions, add a detail if you like, and you get a short brief to edit and send us.</p>
+      <form class="brief" id="brief-form" novalidate="">
+        <div class="field">
+          <label for="b-business">Your business</label>
+          <input id="b-business" name="business" type="text" autocomplete="organization" maxlength="80" required="" aria-describedby="b-business-hint b-business-err" placeholder="For example: a tour company in Shillong">
+          <p class="hint" id="b-business-hint">Its name, or what you sell and where.</p>
+          <p class="err" id="b-business-err" hidden=""></p>
+        </div>
+        <fieldset class="field" id="b-question" aria-describedby="b-question-err">
+          <legend>What do customers ask most?</legend>
+          <div class="chips">
+            <label><input type="radio" name="question" value="How much will it cost?"><span>How much will it cost?</span></label>
+            <label><input type="radio" name="question" value="Will it fit, or what size do I need?"><span>Will it fit? What size?</span></label>
+            <label><input type="radio" name="question" value="Do you have it, and in which colours or sizes?"><span>Do you have it in…?</span></label>
+            <label><input type="radio" name="question" value="Which dates or times are free?"><span>Which dates are free?</span></label>
+            <label><input type="radio" name="question" value="How do I order or pay?"><span>How do I order or pay?</span></label>
+            <label><input type="radio" name="question" value="Something else"><span>Something else</span></label>
+          </div>
+          <p class="err" id="b-question-err" hidden=""></p>
+        </fieldset>
+        <div class="field">
+          <label for="b-detail">One detail <span class="opt">(optional)</span></label>
+          <textarea id="b-detail" name="detail" rows="3" maxlength="400" placeholder="How do enquiries reach you now?"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Write my brief</button>
+      </form>
+    </div>
+    <aside class="margin">
+      <div class="brief-out" id="brief-out" hidden="">
+        <label for="brief-text" class="brief-out-label">Your brief. Edit anything.</label>
+        <textarea id="brief-text" rows="9" spellcheck="true"></textarea>
+        <div class="brief-wa" id="brief-wa" hidden=""></div>
+        <div class="brief-actions">
+          <a class="btn btn-quiet" id="brief-mail" href="#" hidden="">Email it to us both</a>
+          <button type="button" class="btn btn-quiet" id="brief-copy">Copy brief</button>
+        </div>
+        <p class="small" id="brief-nocontact">Copy it, then paste it into the chat where you found our link.</p>
+        <p class="brief-status" id="brief-status" role="status" aria-live="polite"></p>
+      </div>
+      <div class="direct" id="direct-contact">
+        <p class="small">Or reach us directly</p>
+        <ul class="direct-list" id="direct-list"><li><span class="direct-name">Shubham</span><a class="link" href="https://wa.me/918743025203" rel="noopener">WhatsApp +91 87430 25203</a><a class="link" href="mailto:shubhamm18.work@gmail.com">shubhamm18.work@gmail.com</a></li><li><span class="direct-name">Anshul</span><a class="link" href="https://wa.me/919868595497" rel="noopener">WhatsApp +91 98685 95497</a><a class="link" href="mailto:anshulrajput338@gmail.com">anshulrajput338@gmail.com</a></li></ul>
+      </div>
+      <p class="small privacy">The brief is written in your browser. This page stores nothing and sends nothing on its own.</p>
+    </aside>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="sg">
+    <div class="main">
+      <p class="foot-brand"><svg class="mark" aria-hidden="true" focusable="false"><use href="#mark"></use></svg> <span data-bind="studio.name">Parallel Work</span> / <span data-bind="studio.people">Shubham &amp; Anshul</span></p>
+      <p class="small">Concept demos are previews we built to show a business an idea. Business names show who a demo was made for, not an endorsement.</p>
+    </div>
+    <div class="margin">
+      <p class="small">No cookies, no tracking.</p>
+      <p class="small"><a class="link" href="#top">Back to the desk</a></p>
+    </div>
+  </div>
+</footer>
+
+
+</body></html>
